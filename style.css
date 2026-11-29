@@ -16,7 +16,7 @@ body {
 .logo {
     color: #8F4564;
     font-size: 26px;
-    margin: 0;
+    margin: 5px 0;
 }
 
 .nav-links {
@@ -75,4 +75,93 @@ body {
     max-width: 200px;
     height: auto;
     border-radius: 25px;
+}
+
+.contact-header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #F5DE8F;
+    border-radius: 25px;
+}
+
+.contact-header h2 {
+    font-size: 36px;
+    color: #F57D44;
+}
+
+.contact-header p {
+    font-size: 16px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    padding: 50px;
+}
+
+.contact-info {
+    background-color: #B5D14C;
+    padding: 30px;
+    border-radius: 20px;
+    flex: 1;
+}
+
+.contact-info h3 {
+    color: #38683b;
+}
+
+.insta-link {
+    color: #38683b;
+    text-decoration: none;
+    font-weight: bold;
+}
+.contact-form {
+    background-color: #CC270D;
+    padding: 30px;
+    border-radius: 20px;
+    flex: 1;
+}
+.name-field,.email-field,.message-field {
+    color: #E9EEF6;
+}
+.contact-form h3 {
+    color: #E9EEF6;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 2px solid #F2D5DF;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #E86C8D;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #D64F76;
 }
