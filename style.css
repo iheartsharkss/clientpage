@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    background-color: #FFF6E9;
+    font-family: 'Quicksand', sans-serif;
+    color: #59434A;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F7B9D0;
+    padding: 15px 40px;
+}
+
+.logo {
+    color: #8F4564;
+    font-size: 26px;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #59434A;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #E84F75;
+}
+
+.yawn-joy {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #CEE386;
+    border-radius: 25px;
+}
+
+.yawn-joy h2 {
+    font-size: 42px;
+    color: #D95A4B;
+}
+
+.yawn-joy p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.shop-button {
+    background-color: #cc7969;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+.shop-button:hover {
+    background-color: #DB5878;
+}
+.yoy-image {
+    display: block;
+    margin: 30px auto 0;
+    width: 80%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 25px;
+}
