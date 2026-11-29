@@ -118,7 +118,7 @@ body {
     font-weight: bold;
 }
 .contact-form {
-    background-color: #CC270D;
+    background-color: #cb351e;
     padding: 30px;
     border-radius: 20px;
     flex: 1;
@@ -151,7 +151,7 @@ body {
 }
 
 .contact-form button {
-    background-color: #E86C8D;
+    background-color: #910608;
     color: white;
     border: none;
     padding: 12px;
@@ -163,5 +163,5 @@ body {
 }
 
 .contact-form button:hover {
-    background-color: #D64F76;
+    background-color: #e84f4f;
 }
