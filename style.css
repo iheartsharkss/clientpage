@@ -165,3 +165,126 @@ body {
 .contact-form button:hover {
     background-color: #e84f4f;
 }
+
+
+
+
+
+
+
+
+
+.products-header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #AA7F66;
+}
+
+.products-header h2 {
+    font-size: 36px;
+    color: #443025;
+}
+
+.products-header p {
+    font-size: 17px;
+}
+
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 50px;
+}
+
+
+.product-card1 {
+    background-color: #EDA4A5;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+/* Second product card - Brown */
+.product-card2 {
+    background-color: #7F5836;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+
+/* Product card hover effects */
+.product-card1:hover,
+.product-card2:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Product images */
+.product-card1 img,
+.product-card2 img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* Product names */
+.product-card1 h3 {
+    color: #443025;
+    font-size: 20px;
+}
+
+.product-card2 h3 {
+    color: #FFE4D1;
+    font-size: 20px;
+}
+
+.product-card1 p {
+    font-size: 14px;
+    color: #59434A;
+}
+
+.product-card2 p {
+    font-size: 14px;
+    color: #FFF0E5;
+}
+
+.product-card1 h4 {
+    color: #7F5836;
+    font-size: 20px;
+}
+
+.product-card2 h4 {
+    color: #EDA4A5;
+    font-size: 20px;
+}
+
+.product-button {
+    display: inline-block;
+    background-color: #7F5836;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.product-button:hover {
+    background-color: #AA7F88;
+}
+
+.products-footer {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #AA7F66;
+}
+
+.products-footer h2 {
+    color: #443025;
+}
