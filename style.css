@@ -166,14 +166,6 @@ body {
     background-color: #e84f4f;
 }
 
-
-
-
-
-
-
-
-
 .products-header {
     text-align: center;
     padding: 50px 20px;
@@ -206,7 +198,6 @@ body {
     transition: transform 0.3s;
 }
 
-/* Second product card - Brown */
 .product-card2 {
     background-color: #7F5836;
     padding: 20px;
@@ -216,14 +207,12 @@ body {
 }
 
 
-/* Product card hover effects */
 .product-card1:hover,
 .product-card2:hover {
     transform: translateY(-5px);
 }
 
 
-/* Product images */
 .product-card1 img,
 .product-card2 img {
     width: 100%;
@@ -232,8 +221,6 @@ body {
     border-radius: 15px;
 }
 
-
-/* Product names */
 .product-card1 h3 {
     color: #443025;
     font-size: 20px;
