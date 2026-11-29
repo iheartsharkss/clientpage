@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    background-color: #FFF6E9;
+    background-color: #FFF8E0;
     font-family: 'Quicksand', sans-serif;
     color: #59434A;
 }
@@ -98,7 +98,7 @@ body {
     justify-content: center;
     align-items: stretch;
     gap: 30px;
-    padding: 50px;
+    padding: 20px 30px 10px 30px;
 }
 
 .contact-info {
